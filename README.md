@@ -1,7 +1,6 @@
 # Diabetes Prediction System – Machine Learning with Scikit-learn and DVC
 
-**Submitted By:** Amna Sheikh  
-**Registration Number:** [Your Registration Number]  
+**Submitted By:** Amna Sheikh    
 **Course:** MLOps  
 **Instructor:** Tehreem Qasim  
 **Department:** Institute of Information Technology  
